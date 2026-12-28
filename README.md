@@ -14,11 +14,7 @@
 
 **BYI**
   
-I'm only on **safe server**!! <br> I'm really **not that talkative**, so sorry! <br> I don't rlly care about **c + h**, you can do whatever <br> I tend to be **shy** and **awkward** around people I don't know well <br> You can usually find me near **docks** or at the **Countryhumans** area near the bakery <br> I go **AFK/offtab** more often than not, so **whisper me** to interact and I'll try to respond ASAP
-
-**DNI**
-  
-[Basic DNI Criteria](https://basic-dni.crd.co/) <br> If you're a **toxic person** in general
+C+H encouraged!! <br> I'm really **not that talkative**, so sorry! <br> You can usually find me near **docks** or near the **bakery** <br> I tend to be **shy** and **awkward** around people I don't know well <br> I go **AFK/offtab** more often than not, so it's best you **send me a whisper**!
 
 <img src="https://files.catbox.moe/i7mstw.gif"/>
 
