@@ -16,7 +16,7 @@
   
 C+H encouraged!! <br> I'm really **not that talkative**, so sorry! <br> You can usually find me near **docks** or near the **bakery** <br> I tend to be **shy** and **awkward** around people I don't know well <br> I go **AFK/offtab** more often than not, so it's best you **send me a whisper**!
 
-<img src="https://files.catbox.moe/i7mstw.gif"/>
+
 
 
 ★ - [![](https://img.shields.io/badge/Strawpage-red?style=plastic&color=red "Sign my straw!!")](https://themthere.straw.page) | [![](https://img.shields.io/badge/Atabook-blue?style=plastic "Sign my ata!!!")](https://malaysia.atabook.org/) - ★\
