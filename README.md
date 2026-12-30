@@ -8,7 +8,7 @@
   <img src="https://files.catbox.moe/0gajdm.gif" width="40px"/>
 </h1>
 
-![](https://komarev.com/ghpvc/?username=p3rkcrds&color=brightgreen)
+![](https://komarev.com/ghpvc/?username=p3rkcrds&color=green&style=plastic&label=Sightseers "Hello there!") ![](https://img.shields.io/github/followers/p3rkcrds?style=plastic&logoColor=green&label=My+flock&color=green "Baa!")
 
 <div align="center">
 
@@ -18,12 +18,9 @@ C+H encouraged!! <br> I'm really **not that talkative**, so sorry! <br> You can 
 
 <img src="https://files.catbox.moe/i7mstw.gif"/>
 
-**PONYTOWN STATUS**
-</div>
-
-<p align="center">
-⛔ - I use this one the most, I'm open for interactons but I'm usually offtab <br> 💬 - I use this one if I'm really bored and want people to interact
-</p>
+★ - [![](https://img.shields.io/badge/Strawpage-red?style=plastic&color=red "Sign my straw!!")](https://themthere.straw.page) | [![](https://img.shields.io/badge/Atabook-blue?style=plastic "Sign my ata!!!")](https://malaysia.atabook.org/) - ★\
+![](https://img.shields.io/badge/-Garry's%20mod%20Fanatic-029EE9?style=plastic&logo=Steam&labelColor=112847 "371.4 hours on record.. sweats") ![](https://img.shields.io/badge/-Cult%20of%20the%20Lamb%20Devotee-CD292E?style=plastic&logo=Steam&labelColor=112847 "114.7 hours on record") ![](https://img.shields.io/badge/-Saiki's%20%CE%A8--chic%20powers-F43698?style=plastic&label=%CE%A8&labelColor=45D72F "Get it? because Ψ is pronounced sai just like in Saiki and psychic? No? Okay.") ![](https://img.shields.io/badge/DC%20Comics%20Enthusiast-0476F2?style=plastic&logo=dcentertainment "Reading comics was the best choice ever") ![](https://img.shields.io/badge/Green%20Lantern%20Corps-green?style=plastic&label=%EA%97%9E&labelColor=green "Let those who worship evil's might... Beware my power, Green Lantern's light!") [![](https://img.shields.io/badge/Tyler%2C%20the%20Creator-%2379B3E0?style=plastic&label=%E2%99%AB&labelColor=%2379B3E0 "Colourful you are. Yeah, that won't stop. You're my favourite crayon in the box.")](https://www.youtube.com/watch?v=kpVpEnP7ELM) ![](https://img.shields.io/badge/Shepherd_of_sheep-white?style=plastic&logo=tangled&logoColor=white&labelColor=black
+ "I wool always love ewe") ![](https://img.shields.io/badge/%231%20Green%20Lover-green?style=plastic&logo=githubsponsors&logoColor=white "Lmaoaoaoaoao i love this colour pls im crazy for it")
 
 <div align="center">
 <img src="https://files.catbox.moe/bust2t.gif">
