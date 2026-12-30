@@ -2,7 +2,7 @@
   <img src="https://files.catbox.moe/7idwax.png" width="600"/>
 </div>
 
----
+
 <h1>
   PONYTOWN INFO !
   <img src="https://files.catbox.moe/0gajdm.gif" width="40px"/>
