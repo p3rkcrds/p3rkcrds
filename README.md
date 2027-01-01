@@ -41,5 +41,8 @@ C+H encouraged!! <br> I'm really **not that talkative**, so sorry! <br> You can 
 </p>
 
 <div align="center">
-<img src="https://files.catbox.moe/vgpjdb.gif"> <img src="https://files.catbox.moe/ncu2h3.gif" width="90"> <img src="https://files.catbox.moe/1rkfez.jpg"> <img src="https://files.catbox.moe/67r2qp.gif"> <img src="https://files.catbox.moe/93e2kr.gif"> <img src="https://files.catbox.moe/kb9h2w.gif"> <img src="https://files.catbox.moe/fnac1i.jpg"> <img src="https://files.catbox.moe/zafaro.png"> <img src="https://files.catbox.moe/vqtm51.jpg"> <img src="https://files.catbox.moe/e52au1.gif"> <img src="https://files.catbox.moe/ea7gl4.jpg"> <img src="https://files.catbox.moe/w96hfr.gif"> <img src="https://files.catbox.moe/49k7eu.gif"> <img src="https://files.catbox.moe/bzchyt.gif">
+  <details>
+  <summary> stamps </summary>
+    <img src="https://files.catbox.moe/vgpjdb.gif"> <img src="https://files.catbox.moe/ncu2h3.gif" width="90"> <img src="https://files.catbox.moe/1rkfez.jpg"> <img src="https://files.catbox.moe/67r2qp.gif"> <img src="https://files.catbox.moe/93e2kr.gif"> <img src="https://files.catbox.moe/kb9h2w.gif"> <img src="https://files.catbox.moe/fnac1i.jpg"> <img src="https://files.catbox.moe/zafaro.png"> <img src="https://files.catbox.moe/vqtm51.jpg"> <img src="https://files.catbox.moe/e52au1.gif"> <img src="https://files.catbox.moe/ea7gl4.jpg"> <img src="https://files.catbox.moe/w96hfr.gif"> <img src="https://files.catbox.moe/49k7eu.gif"> <img src="https://files.catbox.moe/bzchyt.gif"> <img src="https://files.catbox.moe/t45q3j.gif"> <<img src="https://files.catbox.moe/jh9c7c.gif">
+  </details>
 </div>
