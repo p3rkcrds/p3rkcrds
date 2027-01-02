@@ -8,7 +8,7 @@
   <img src="https://files.catbox.moe/0gajdm.gif" width="40px"/>
 </h1>
 
-![](https://komarev.com/ghpvc/?username=p3rkcrds&color=green&style=plastic&label=Sightseers "Hello there!") ![](https://img.shields.io/github/followers/p3rkcrds?style=plastic&logoColor=green&label=My+flock&color=green "Baa!")
+![](https://komarev.com/ghpvc/?username=p3rkcrds&color=green&style=plastic&label=Sightseers "Hello there!") [![](https://img.shields.io/github/followers/p3rkcrds?style=plastic&logoColor=green&label=My+flock&color=green "Baa!")](https://github.com/p3rkcrds?tab=following)
 
 <div align="center">
 
